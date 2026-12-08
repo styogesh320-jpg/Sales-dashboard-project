@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales & Revenue Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Sales & Revenue Analysis Dashboard</h1>
+    <p>Business Sales Performance Analysis</p>
+</header>
+
+<div class="container">
+
+    <h2>Dashboard Overview</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Total Revenue</h3>
+            <p id="revenue">₹0</p>
+        </div>
+
+        <div class="card">
+            <h3>Quantity Sold</h3>
+            <p id="quantity">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Products</h3>
+            <p id="products">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Regions</h3>
+            <p id="regions">0</p>
+        </div>
+    </div>
+
+    <h2>Sales Filters</h2>
+
+    <div class="filters">
+        <select id="productFilter">
+            <option value="All">All Products</option>
+        </select>
+
+        <select id="regionFilter">
+            <option value="All">All Regions</option>
+        </select>
+
+        <select id="categoryFilter">
+            <option value="All">All Categories</option>
+        </select>
+    </div>
+
+    <h2>Sales Charts</h2>
+
+    <div class="charts">
+        <div class="chart-box">
+            <h3>Revenue by Product</h3>
+            <canvas id="productChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h3>Revenue by Region</h3>
+            <canvas id="regionChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h3>Revenue by Date</h3>
+            <canvas id="dateChart"></canvas>
+        </div>
+    </div>
+
+    <h2>Sales Data</h2>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Product</th>
+                    <th>Category</th>
+                    <th>Region</th>
+                    <th>Quantity</th>
+                    <th>Unit Price</th>
+                    <th>Revenue</th>
+                </tr>
+            </thead>
+            <tbody id="salesTable"></tbody>
+        </table>
+    </div>
+
+    <h2>Upload Sales CSV</h2>
+    <input type="file" id="csvUpload" accept=".csv">
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
